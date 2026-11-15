@@ -15,7 +15,7 @@ export default function Footer() {
         <div><h4>Guides</h4>{guides.map(([h, l]) => <Link key={h} href={h}>{l}</Link>)}</div>
         <div><h4>Contact</h4><p>{site.address}</p><a href={`mailto:${site.email}`}>{site.email}</a><a href={site.phoneHref}>Call {site.phone}</a><a href={site.whatsapp} target="_blank" rel="noopener">WhatsApp {site.phone}</a></div>
       </div>
-      <p className="wrap copy">A Digitocrate group company · <a href="https://digitocrate.com/">Digitocrate</a> · <a href="https://seocontentmaster.com/">SEO Content Master</a> · <a href="https://googlesexpert.com/">Google’s Expert</a><br />© {site.founded}–2026 Google Peak. All rights reserved.</p>
+      <p className="wrap copy">A Digitocrate group company · <a href="https://digitocrate.com/">Digitocrate</a> · <a href="https://seocontentmaster.com/">SEO Content Master</a> · <a href="https://googlesexpert.com/">Google’s Expert</a><br />© 2022–{new Date().getFullYear()} Google Peak. All rights reserved.</p>
     </footer>
   );
 }
