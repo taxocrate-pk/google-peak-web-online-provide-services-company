@@ -25,3 +25,23 @@ h1{font-size:36px;line-height:1.2;color:var(--navy);margin:0 0 14px}h2{font-size
 .sidetab{position:fixed;right:0;top:40%;z-index:60;writing-mode:vertical-rl;transform:rotate(180deg);background:#b3261e;color:#fff;font:700 14px/1 Arial,sans-serif;padding:14px 9px;border-radius:0 8px 8px 0;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .sidetab:hover{background:#8f1d17;color:#fff}
 @media(max-width:600px){.sidetab{font-size:12px;padding:10px 7px;top:35%}}
+
+/* Colourful theme (Nov 2026): warm logo colours — red, amber, teal — so Google Peak looks different from the plain white Digitocrate site. */
+:root{--red:#e2402b;--amber:#f59e0b;--teal:#0d9488;--blue:#d6361f;--navy:#1f2a44}
+a{color:#c2321c}
+.btn{background:linear-gradient(135deg,#ef5a2a,#e2402b);border-color:#e2402b;box-shadow:0 6px 18px rgba(226,64,43,.25)}
+.btn:hover{background:#b82b17;border-color:#b82b17}
+.btn-ghost{background:#fff;color:#c2321c;box-shadow:none}
+.hero{background:radial-gradient(600px 300px at 0% 0%,rgba(245,158,11,.22),transparent 70%),radial-gradient(520px 300px at 100% 10%,rgba(13,148,136,.16),transparent 70%),radial-gradient(500px 260px at 60% 100%,rgba(226,64,43,.12),transparent 70%),#fffaf3}
+.eyebrow{color:var(--teal)}
+h1{background:linear-gradient(90deg,#1f2a44 0%,#1f2a44 55%,#c2321c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cards .card{border-top:4px solid var(--red);box-shadow:0 4px 14px rgba(31,42,68,.06)}
+.cards .card:nth-child(4n+2){border-top-color:var(--amber)}
+.cards .card:nth-child(4n+3){border-top-color:var(--teal)}
+.cards .card:nth-child(4n+4){border-top-color:#6d4bd8}
+.content th{background:linear-gradient(90deg,#e2402b,#f59e0b)}
+.content tr:nth-child(even) td{background:#fff8ef}
+.side-box{background:linear-gradient(180deg,#fff4e6,#fff);border-color:#f6d9b8}
+.faq details[open]{border-color:var(--amber);background:#fffbf4}
+.nav a:hover{color:var(--red)}
+.ftr{background:linear-gradient(135deg,#1f2a44,#2a1f44)}
