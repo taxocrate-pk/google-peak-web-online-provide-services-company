@@ -14,7 +14,7 @@ function Figure({ v, eager }) {
 export default function PageView({ page }) {
   const url = `${site.url}${page.slug ? `/${page.slug}/` : '/'}`;
   const schema = [
-    { '@context': 'https://schema.org', '@type': page.type === 'guide' ? 'Article' : 'Service', name: page.h1, headline: page.h1, description: page.description, url, provider: { '@type': 'Organization', name: site.name, url: site.url }, author: { '@type': 'Person', name: 'Syed Mohsin Ali Shah' }, dateModified: '2026-10-30', image: page.images.map((v) => `${site.url}${v.src}`) },
+    { '@context': 'https://schema.org', '@type': page.type === 'guide' ? 'Article' : 'Service', name: page.h1, headline: page.h1, description: page.description, url, provider: { '@type': 'Organization', name: site.name, url: site.url }, author: { '@type': 'Person', name: 'Syed Mohsin Ali Shah' }, dateModified: '2026-11-15', image: page.images.map((v) => `${site.url}${v.src}`) },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: page.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ...page.images.map((v) => ({ '@context': 'https://schema.org', '@type': 'ImageObject', contentUrl: `${site.url}${v.src}`, name: v.title, caption: v.caption, description: v.description })),
   ];

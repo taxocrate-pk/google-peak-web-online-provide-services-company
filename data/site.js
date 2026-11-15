@@ -1,7 +1,7 @@
 export const site = {
   name: 'Google Peak',
   url: 'https://googlepeak.com',
-  tagline: 'Website Design and Development — Built for Google’s Top 3',
+  tagline: 'Local SEO and Google Maps — Reach the Peak of Google',
   email: 'info@googlepeak.com',
   phone: '+92 302 6644789',
   phoneHref: 'tel:+923026644789',
@@ -9,16 +9,16 @@ export const site = {
   address: 'M-51, Mezzanine Floor, Muneer Mobile Mall, Block 17, Gulistan-e-Jauhar, Karachi, Pakistan',
   reviewer: 'Syed Mohsin Ali Shah, SEO strategist with 28+ years of search experience',
   publisher: 'Google Peak, Karachi',
-  updated: '30 October 2026',
+  updated: '15 November 2026',
   founded: '2016',
 };
 
 export const nav = [
-  { label: 'SEO-Ready Websites', href: '/search-engine-optimization/' },
-  { label: 'Landing Pages', href: '/digital-marketing-services/' },
-  { label: 'Web Development', href: '/web-development/' },
-  { label: 'E-commerce', href: '/e-commerce/' },
-  { label: 'Website Content', href: '/content-writing/' },
-  { label: 'About', href: '/about-us/' },
+  { label: 'Local SEO', href: '/search-engine-optimization/' },
+  { label: 'Google Business Profile', href: '/google-business-profile/' },
+  { label: 'Google Maps Ranking', href: '/google-maps-ranking/' },
+  { label: 'Reviews', href: '/review-management/' },
+  { label: 'Legal SEO', href: '/legal-seo-for-lawyers/' },
+  { label: 'Website Package', href: '/web-development/' },
   { label: 'Contact', href: '/contact-us/' },
 ];

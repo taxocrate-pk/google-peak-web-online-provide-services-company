@@ -2,7 +2,7 @@
 // Overlapping topics are differentiated by intent: definition, how-to, benefits, checklist.
 import { v, cards } from './helpers';
 
-const svc = `<h2>Need Help? Google Peak Does This for Clients</h2><p>If you would rather have it done for you, see our <a href="/search-engine-optimization/">SEO services in Pakistan</a> or <a href="/content-writing/">content writing services</a>, or WhatsApp +92 302 6644789.</p>`;
+const svc = `<h2>Need Help? Google Peak Does This for Clients</h2><p>If you would rather have it done for you, see our <a href="/search-engine-optimization/">local SEO services in Pakistan</a> or <a href="https://seocontentmaster.com/seo-content-writing-marketing-services/">content writing services</a> from our sister company SEO Content Master, or WhatsApp +92 302 6644789.</p>`;
 
 /* ---------------------------------------------------------------- WHAT IS SEO */
 const whatIsSeo = {
@@ -170,7 +170,7 @@ ${svc}
     ['How long should an SEO page be?', 'Long enough to answer fully — often 800–1,500 words for a service page.'],
     ['Can AI write SEO content?', 'AI can draft, but facts, local detail and keyword planning still need a human editor.'],
   ],
-  related: [['/content-writing/', 'Content Writing Services in Pakistan'], ['/article-rewriting-what-is-article-rewriting-article-rewriting-ai-tools/', 'Article Rewriting']],
+  related: [['/search-engine-optimization/', 'Local SEO Services in Pakistan'], ['/article-rewriting-what-is-article-rewriting-article-rewriting-ai-tools/', 'Article Rewriting']],
   images: [
     v('seo-content-writing-six-rules-chart', 'SEO content writing rules: keyword first, key phrase in headings, healthy density, complete answers, trust lines and internal links', 'SEO Content Writing: Six Rules', 'The six rules of SEO content writing used by Google Peak, Karachi. Illustrative summary.', 'Google Peak chart of SEO content writing rules for websites in Pakistan: keyword in the first paragraph, key phrase in H2 and H3 headings, healthy density, complete answers with prices and FAQs, reviewed-by and updated lines, internal links.'),
     v('seo-content-writing-service-vs-guide-chart', 'SEO content writing for service pages versus guides: buyer intent with fees and WhatsApp, question intent with answers and links to services', 'SEO Content Writing: Service Pages vs Guides', 'How SEO content writing differs for service pages and guides. Illustrative comparison by Google Peak, Pakistan.', 'Google Peak comparison chart for SEO content writing: service pages target buyers with service and city, fees, process and WhatsApp buttons; guides target questions with a direct answer, depth, tables and a link to the service page.'),
@@ -229,7 +229,7 @@ ${svc}
     ['Where is content writing used?', 'Websites, blogs, social media, email, ads and product pages.'],
     ['Why is content writing important?', 'It helps Google understand your business and helps customers decide.'],
   ],
-  related: [['/content-writing/', 'Content Writing Services in Pakistan'], ['/content-writing-seo-content-writing-why-is-seo-content-writing-important/', 'SEO Content Writing']],
+  related: [['/search-engine-optimization/', 'Local SEO Services in Pakistan'], ['/content-writing-seo-content-writing-why-is-seo-content-writing-important/', 'SEO Content Writing']],
   images: [
     v('content-writing-definition-applications-chart', 'Content writing applications: website pages, blogs and guides, social media, email, ads and product pages', 'Content Writing: Six Applications', 'Where content writing is used by businesses in Pakistan. Illustrative summary by Google Peak, Karachi.', 'Google Peak chart of content writing applications for businesses in Pakistan: website pages, blogs and guides, social media posts, email newsletters, Google and Meta ad text, and e-commerce product pages.'),
     v('content-writing-vs-copywriting-vs-seo-writing-chart', 'Content writing versus copywriting versus SEO content writing: inform and engage, persuade to act now, rank for searches and convert', 'Content Writing, Copywriting and SEO Writing Compared', 'How content writing differs from copywriting and SEO writing. Illustrative comparison by Google Peak, Pakistan.', 'Google Peak comparison chart: content writing informs and engages; copywriting persuades readers to act now; SEO content writing ranks for searches and converts visitors into enquiries.'),
@@ -400,7 +400,7 @@ ${svc}
     ['Can AI rewrite articles?', 'AI can draft, but a human must check facts and add original detail.'],
     ['Should I change the URL when rewriting?', 'No — keep the URL to preserve its rankings and links.'],
   ],
-  related: [['/content-writing/', 'Content Writing Services in Pakistan'], ['/content-writing-seo-content-writing-why-is-seo-content-writing-important/', 'SEO Content Writing']],
+  related: [['/search-engine-optimization/', 'Local SEO Services in Pakistan'], ['/content-writing-seo-content-writing-why-is-seo-content-writing-important/', 'SEO Content Writing']],
   images: [
     v('article-rewriting-ai-tools-use-check-add-chart', 'Article rewriting with AI tools: use AI for drafts and outlines, check facts and local details manually, always add original experience', 'Article Rewriting With AI Tools', 'How to use AI tools safely for article rewriting. Illustrative summary by Google Peak, Karachi.', 'Google Peak chart on article rewriting with AI tools for websites in Pakistan: use AI for first drafts and outlines; manually check facts, prices, laws and dates; always add original experience, examples and data.'),
     v('article-rewriting-six-step-process-chart', 'Article rewriting process: keyword and intent, check rankings, outline, draft, fact-check and edit, keep the same URL and update the date', 'Article Rewriting: Six-Step Process', 'A six-step article rewriting process that protects rankings. Illustrative process by Google Peak, Pakistan.', 'Google Peak process chart for article rewriting: choose keyword and intent, check what ranks, outline, draft with original detail, fact-check and add tables and FAQs, keep the same URL and update the date.'),
@@ -442,7 +442,7 @@ ${cards([
 
 <h3>Content That Builds Trust in the Renewable Energy Transition</h3>
 <p>Show real installations, warranty terms, brand names, net-metering steps and payback calculations. Buyers spending large sums want evidence, not slogans. The renewable energy transition rewards energy businesses that explain clearly and answer quickly.</p>
-<h2>Marketing an Energy Business Through the Renewable Energy Transition</h2><p>Google Peak plans <a href="/search-engine-optimization/">SEO</a> and <a href="/digital-marketing-services/">digital marketing</a> for energy companies in Pakistan. WhatsApp +92 302 6644789.</p>
+<h2>Marketing an Energy Business Through the Renewable Energy Transition</h2><p>Google Peak plans <a href="/search-engine-optimization/">SEO</a> and <a href="/google-business-profile/">Google Business Profile</a> for energy companies in Pakistan. WhatsApp +92 302 6644789.</p>
 `,
   faq: [
     ['What is the renewable energy transition?', 'The global shift from fossil fuels to renewable sources such as solar and wind, supported by batteries and electrification.'],
@@ -450,7 +450,7 @@ ${cards([
     ['How should a solar company market online?', 'Price and city pages for SEO, Google Ads on buying keywords, reviews and WhatsApp quotes.'],
     ['Does Google Peak work with energy companies?', 'Yes, on SEO, ads and websites.'],
   ],
-  related: [['/digital-marketing-services/', 'Digital Marketing Services in Pakistan'], ['/search-engine-optimization/', 'SEO Services in Pakistan']],
+  related: [['/google-business-profile/', 'Google Business Profile Optimisation'], ['/search-engine-optimization/', 'SEO Services in Pakistan']],
   sources: 'Source: International Energy Agency — https://www.iea.org/',
   images: [
     v('renewable-energy-transition-solar-search-types-chart', 'Renewable energy transition in Pakistan: how solar buyers search — price searches, comparison searches and local installer searches', 'How Solar Buyers Search in Pakistan', 'Search patterns of solar buyers during the renewable energy transition in Pakistan. Illustrative summary by Google Peak, Karachi.', 'Google Peak chart of how customers in Karachi, Lahore and Islamabad search during the renewable energy transition: solar system price searches, on-grid versus hybrid and battery comparisons, and local installer searches.'),
