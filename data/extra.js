@@ -93,6 +93,7 @@ ${cards([
 
 <h2>Grow After Launch</h2>
 <p>Once your website is live, our <a href="/">local SEO packages</a> help you climb Google Maps and local search so customers find you.</p>
+<p>Planning your budget? See <a href="/website-and-seo-cost-pakistan/">what a website plus SEO costs in Pakistan</a>.</p>
 `,
   faq: [
     ['Is the domain registered in my name?', 'Yes. The domain belongs to you and is registered in your or your company’s name.'],
@@ -100,7 +101,7 @@ ${cards([
     ['How do I get the PKR 5,000 discount?', 'The discount applies when you register your company, sole proprietorship or partnership through our group. Mention it when you contact us.'],
     ['Can I add more pages later?', 'Yes. Extra pages and features can be added at any time for a small fee.'],
   ],
-  related: [['/', 'Local SEO Services'], ['/google-business-profile/', 'Google Business Profile'], ['/contact-us/', 'Contact Google Peak']],
+  related: [['/website-and-seo-cost-pakistan/', 'Website + SEO Cost in Pakistan'], ['/', 'Local SEO Services'], ['/google-business-profile/', 'Google Business Profile'], ['/contact-us/', 'Contact Google Peak']],
   images: [
     v('google-peak-business-website-package-pakistan', 'Business website package in Pakistan by Google Peak: 5 pages, domain and hosting for one year, Google Business Profile, PKR 25,000', 'Business Website Package — PKR 25,000', 'What is included in the Google Peak business website package. Illustrative summary.', 'Google Peak chart of the PKR 25,000 business website package: up to 5 pages, domain and hosting for the first year, Google Business Profile and WhatsApp button, PKR 20,000 with company registration.'),
   ],
