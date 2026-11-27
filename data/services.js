@@ -24,7 +24,7 @@ const pricing = `<table>
 <p>No long contract — month to month. Overseas clients can pay in US dollars. We never promise a guaranteed number-one position; we show you where you rank every month on a map grid.</p>`;
 
 const sisters = `<h2>Need a Website, Content or Google Ads?</h2>
-<p>Google Peak focuses on local SEO and Google Maps. Our sister companies handle the rest: <a href="https://digitocrate.com/">Digitocrate</a> builds fast websites and moves WordPress sites to Next.js, <a href="https://seocontentmaster.com/">SEO Content Master</a> writes SEO content, and <a href="https://googlesexpert.com/">Google’s Expert</a> runs Google Ads and paid campaigns.</p>`;
+<p>Google Peak focuses on local SEO and Google Maps. Our sister teams in the Digitocrate group handle the rest: Digitocrate builds websites and moves WordPress sites to Next.js, SEO Content Master writes SEO content, and Google’s Expert runs Google Ads and paid campaigns.</p>`;
 
 /* ------------------------------------------------------------------ HOME */
 const home = {

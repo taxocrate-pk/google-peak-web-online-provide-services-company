@@ -63,6 +63,8 @@ const packagePage = {
   h1: 'Business Website Package — PKR 25,000 With Domain, Hosting and Google Listing',
   intro: 'Just registered a company, sole proprietorship or partnership? Get a professional, mobile-friendly website, your own domain, the first year of hosting and a Google Business Profile — all for a fixed PKR 25,000. Registering your business with our group? Pay only PKR 20,000.',
   body: `
+<p><strong>For complete website design and development</strong> (larger sites, online stores and custom builds), our sister team Digitocrate handles builds: <a href="https://digitocrate.com/web-development/">website design and development by Digitocrate</a>. This page covers the fixed starter package only.</p>
+
 <h2>What You Get for PKR 25,000</h2>
 ${cards([
   ['Up to 5 Pages', 'Home, About, Services, Contact and one more page of your choice.'],
@@ -82,7 +84,7 @@ ${cards([
 <tr><td>Renewal from the second year (domain + hosting + small updates)</td><td>Quoted at renewal</td></tr>
 </tbody>
 </table>
-<p>Delivered in about 7–10 working days after we receive your logo, text and photos. Need more pages, an online store or a custom design? Our sister company <a href="https://digitocrate.com/web-development/">Digitocrate</a> builds larger websites.</p>
+<p>Delivered in about 7–10 working days after we receive your logo, text and photos. Need more pages, an online store or a custom design? Our sister team Digitocrate (linked at the top of this page) builds larger websites.</p>
 
 <h2>Who This Package Is For</h2>
 <ul>
