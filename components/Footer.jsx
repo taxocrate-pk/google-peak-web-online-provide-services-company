@@ -3,6 +3,7 @@ import { site, nav } from '@/data/site';
 const guides = [
   ['/what-is-seo-is-seo-important-how-does-seo-work-learn-seo/', 'What is SEO?'],
   ['/what-is-backlinking-and-how-to-do-it/', 'How to Build Backlinks'],
+  ['/google-search-console-guide-for-business-owners/', 'Google Search Console Guide'],
   ['/article-rewriting-what-is-article-rewriting-article-rewriting-ai-tools/', 'Article Rewriting'],
   ['/what-is-google-peak/', 'What is Google Peak?'],
 ];

@@ -45,7 +45,7 @@ ${cards([
 </ul>
 
 <h2>How to Learn SEO</h2>
-<p>Start with Google's own SEO Starter Guide, set up Google Search Console for your site, and practise on one page: research a keyword, rewrite the page around it and watch its position over a few weeks. Our related guides on <a href="/what-is-backlinking-and-how-to-do-it/">building backlinks</a> and <a href="/content-writing-seo-content-writing-why-is-seo-content-writing-important/">SEO content writing</a> are the natural next steps after learning what SEO is.</p>
+<p>Start with Google's own SEO Starter Guide, set up <a href="/google-search-console-guide-for-business-owners/">Google Search Console</a> for your site, and practise on one page: research a keyword, rewrite the page around it and watch its position over a few weeks. Our related guides on <a href="/what-is-backlinking-and-how-to-do-it/">building backlinks</a> and <a href="/content-writing-seo-content-writing-why-is-seo-content-writing-important/">SEO content writing</a> are the natural next steps after learning what SEO is.</p>
 ${svc}
 `,
   faq: [
@@ -76,7 +76,7 @@ const seoChecklist = {
   body: `
 <h2>SEO Checklist Step 1: Set Up Google Tools</h2>
 <ul>
-<li>Verify your site in Google Search Console and submit the sitemap.</li>
+<li>Verify your site in Google Search Console and submit the sitemap (our <a href="/google-search-console-guide-for-business-owners/">Google Search Console guide</a> shows how).</li>
 <li>Install Google Analytics 4 and mark calls and WhatsApp clicks as conversions.</li>
 <li>Claim and complete your Google Business Profile.</li>
 </ul>
@@ -241,14 +241,23 @@ const blHow = {
   slug: 'what-is-backlinking-and-how-to-do-it',
   type: 'guide',
   keyword: 'Backlinking',
-  title: 'What is Backlinking and How to Do It? | Link Building Guide',
-  description: 'What backlinking is and how to do it safely: directories, guest articles, local news, partners and linkable guides — plus links to avoid.',
+  title: 'What is Backlinking? How to Do It Safely, Step by Step | Google Peak',
+  description: 'What backlinking is, how Google treats backlinks and how to build them safely: a step-by-step plan for local businesses in Pakistan, how to check your backlinks in Google, and links to avoid.',
   eyebrow: 'Link Building · Google Peak Guide',
   h1: 'What is Backlinking and How to Do It Safely?',
-  intro: 'Backlinking is the process of getting other websites to link to yours. Each relevant link acts like a recommendation that helps Google trust your pages. This guide focuses on how to do backlinking safely, step by step.',
+  intro: 'Backlinking is the process of getting other websites to link to yours. Google treats each relevant link as a recommendation that helps it trust your pages, and ignores or penalises links that look manipulated. This guide explains how Google sees backlinks, gives a step-by-step backlinking plan for a local business in Pakistan, and shows how to check which sites already link to you.',
   body: `
 <h2>Backlinking Explained in One Minute</h2>
-<p>A backlink is a clickable link on another website pointing to your site. Backlinking is the ongoing work of earning those links. Google treats links from relevant, reputable sites as votes of confidence; links from spam sites can do harm.</p>
+<p>A backlink is a clickable link on another website pointing to your site. Backlinking is the ongoing work of earning those links. Google treats links from relevant, reputable sites as votes of confidence; links from spam sites can do harm. In Urdu terms, if you have wondered "backlink kya hai", it is simply another website pointing its readers to yours.</p>
+
+<h2>How Google Treats Backlinks</h2>
+<p>Google discovers new pages by following links, and uses links as one of many signals of which pages deserve to rank. Three things matter far more than the raw number of links:</p>
+${cards([
+  ['Relevance', 'A link from a site about your industry or your city carries more meaning than one from an unrelated site.'],
+  ['Trust', 'Links from established organisations, associations and real publications count; links from thin, spammy sites are ignored or can hurt.'],
+  ['Naturalness', 'Links should exist because a real person chose to mention you. Google\'s spam policies treat buying, selling or swapping links to manipulate rankings as link spam.'],
+])}
+<p>There is no way to "submit a backlink to Google". Google finds links on its own when it crawls the linking page. Your job is to earn links on pages Google already visits.</p>
 
 <h2>How to Do Backlinking: Seven Safe Methods</h2>
 <table>
@@ -264,6 +273,20 @@ const blHow = {
 </tbody>
 </table>
 
+<h2>A Step-by-Step Backlinking Plan for a Local Business</h2>
+<ol>
+<li><strong>Fix your own house first.</strong> Make sure the page you want links to is genuinely useful, loads quickly and is linked from your home page. Links to a weak page rarely help much.</li>
+<li><strong>Claim the basics.</strong> Complete your Google Business Profile and a handful of reputable business directories with exactly the same name, address and WhatsApp number everywhere.</li>
+<li><strong>List the relationships you already have.</strong> Suppliers, distributors, landlords, event venues, associations, alumni networks and partner clinics or chambers. Ask each for a listing or mention with a link.</li>
+<li><strong>Create one piece worth citing.</strong> A clear local guide, checklist or explainer (for example, documents needed for a service in your city) is something other sites and journalists can reference.</li>
+<li><strong>Offer expert comment.</strong> Local news sites, community pages and industry blogs often need a quote from a practitioner. Each published comment can carry a link.</li>
+<li><strong>Turn mentions into links.</strong> Search for your business name; where a site mentions you without linking, politely ask them to add the link.</li>
+<li><strong>Review monthly.</strong> Check the new linking sites in Search Console, note what worked and repeat it.</li>
+</ol>
+
+<h2>Local Backlinks and Google Maps</h2>
+<p>For businesses that serve nearby customers, local links from city associations, area directories, community organisations and local news support the prominence part of <a href="/google-maps-ranking/">Google Maps ranking</a>. Consistent business details on those pages also reinforce what Google already knows from your Business Profile.</p>
+
 <h2>Backlinking Anchor Text</h2>
 <p>Anchor text is the clickable wording. Use a natural mix: your brand name, the page title, and occasionally the keyword. If every link uses the exact keyword, it looks manipulated.</p>
 
@@ -274,6 +297,10 @@ ${cards([
   ['Irrelevant Sites', 'Links from unrelated foreign spam pages.'],
 ])}
 
+<h2>How to Check Your Backlinks in Google</h2>
+<p>The free way to see which sites link to you is the <strong>Links</strong> report in Google Search Console. It lists your top linking sites, your most linked pages and your internal links. It is a sample rather than every link on the web, but it is the view that comes directly from Google. If you have not set it up yet, follow our <a href="/google-search-console-guide-for-business-owners/">Google Search Console guide for business owners</a>.</p>
+<p>Check three things each month: are new relevant sites appearing, which of your pages receive links, and are any strange foreign or spammy domains showing up. A few odd links are normal and Google generally ignores them; you do not need to disavow every unknown site.</p>
+
 <h3>How Much Backlinking Is Enough?</h3>
 <p>There is no fixed number. Look at the pages ranking above you, see roughly how many relevant sites link to them, and aim to match their quality rather than their quantity. For why backlinking pays off, read <a href="/backlinks-or-backlinking-what-it-is-why-it-is-important-and-what-are-the-benefits/">the benefits of backlinks</a>.</p>
 ${svc}
@@ -283,8 +310,10 @@ ${svc}
     ['Is buying backlinks safe?', 'Cheap bulk link packages are spam and can lead to penalties.'],
     ['What is anchor text?', 'The clickable words of a link; keep it natural and varied.'],
     ['How long do backlinks take to work?', 'Usually several weeks to a few months after Google finds them.'],
+    ['Can I submit backlinks to Google?', 'No. Google finds links when it crawls the pages that contain them. Earn links on real, regularly updated sites instead.'],
+    ['How do I see my backlinks in Google?', 'Use the Links report in Google Search Console, which lists your top linking sites and most linked pages.'],
   ],
-  related: [['/backlinks-or-backlinking-what-it-is-why-it-is-important-and-what-are-the-benefits/', 'Benefits of Backlinks'], ['/search-engine-optimization/', 'SEO Services in Pakistan']],
+  related: [['/backlinks-or-backlinking-what-it-is-why-it-is-important-and-what-are-the-benefits/', 'Benefits of Backlinks'], ['/google-search-console-guide-for-business-owners/', 'Google Search Console Guide'], ['/google-maps-ranking/', 'Google Maps Ranking Service'], ['/search-engine-optimization/', 'SEO Services in Pakistan']],
   images: [
     v('backlinking-how-to-do-it-seven-methods-chart', 'How to do backlinking: business directories, trade associations, guest articles, local news, partners, linkable guides and unlinked mentions', 'How to Do Backlinking: Seven Safe Methods', 'Seven safe backlinking methods for businesses in Pakistan. Illustrative summary by Google Peak, Karachi.', 'Google Peak chart of safe backlinking methods for businesses in Karachi, Lahore and Islamabad: reputable directories, trade associations, guest articles, local news and PR, partners and suppliers, linkable guides, and unlinked mentions.'),
     v('backlinking-mistakes-to-avoid-chart', 'Backlinking mistakes to avoid: bought link packages, private blog networks and links from irrelevant spam sites', 'Backlinking Mistakes to Avoid', 'Three backlinking mistakes that can harm rankings. Illustrative warning by Google Peak, Pakistan.', 'Google Peak warning chart on backlinking mistakes: cheap bought link packages, private blog networks, and links from irrelevant spam websites, all of which can lead to Google penalties.'),
@@ -458,4 +487,122 @@ ${cards([
   ],
 };
 
-export const guidePages = [whatIsSeo, seoChecklist, seoCw, cwDef, blHow, blBen, rewrite, energy];
+
+/* ---------------------------------------------------------------- SEARCH CONSOLE GUIDE (1 December 2026) */
+const gscGuide = {
+  slug: 'google-search-console-guide-for-business-owners',
+  type: 'guide',
+  keyword: 'Google Search Console guide',
+  title: 'Google Search Console Guide for Business Owners in Pakistan | Google Peak',
+  description: 'A plain Google Search Console guide for business owners in Pakistan: set it up, verify your domain, read the Performance report, fix indexing, check backlinks and spot local search wins.',
+  eyebrow: 'Search Console · Google Peak Guide',
+  h1: 'Google Search Console Guide for Business Owners in Pakistan',
+  intro: 'Google Search Console is Google\'s free tool that shows how your website appears in Google Search: which searches show your pages, how often people click, which pages Google has indexed and which sites link to you. This Google Search Console guide walks a clinic, law chamber, school, restaurant or shop owner in Pakistan through setting it up and the few reports that actually matter.',
+  body: `
+<h2>What Google Search Console Tells You (and What It Does Not)</h2>
+<p>Search Console reports on your website in Google's normal web results. It answers questions such as "do people find us when they search <em>dentist in Gulshan</em>?", "is our new services page in Google yet?" and "is something broken that stops Google reading our site?". It is the most reliable source for this because the numbers come from Google itself.</p>
+<p>It does not show everything. Calls, direction requests and messages from your Google Business Profile are counted inside Business Profile's own performance screen, not in Search Console. It also does not show what visitors do after they land on your site; that is the job of Google Analytics. Think of the three together: Business Profile for Maps actions, Search Console for search visibility, Analytics for behaviour on the site.</p>
+
+<h2>Step 1: Add Your Website to Search Console</h2>
+<p>Go to Google Search Console and sign in with a Google account the business controls, ideally a shared business account rather than a staff member's personal Gmail. When people leave, access should not leave with them.</p>
+<h3>Domain Property or URL-Prefix Property?</h3>
+${cards([
+  ['Domain property (recommended)', 'Covers every version of your site: with and without www, http and https, and all subdomains. Verified by adding a DNS TXT record at your domain registrar or hosting panel.'],
+  ['URL-prefix property', 'Covers only one exact address, for example https://www.yoursite.pk/. Easier to verify with an HTML file or tag, but data from other versions is missed.'],
+])}
+<h3>Verifying Through DNS</h3>
+<ol>
+<li>Choose <strong>Domain</strong>, type your domain without https or www, and copy the TXT record Google gives you.</li>
+<li>Log in to the panel where your domain is managed (your registrar, hosting cPanel or a DNS service) and open the DNS records area.</li>
+<li>Add a new <strong>TXT</strong> record, leave the host as @ (or blank), paste the value and save.</li>
+<li>Return to Search Console and click <strong>Verify</strong>. DNS changes can take from a few minutes to a day; if it fails, wait and try again rather than adding the record twice.</li>
+</ol>
+<p>If a developer or agency built your website, ask them to add the record for you, but make sure the property is owned by your own account and that they are added as a user, not the other way round.</p>
+
+<h2>Step 2: Submit Your Sitemap</h2>
+<p>A sitemap is a file that lists your website's pages so Google can find them. Most website platforms create one automatically, usually at <code>/sitemap.xml</code> or <code>/sitemap_index.xml</code>. Open the <strong>Sitemaps</strong> report, enter the sitemap address and submit it. A status of "Success" means Google can read it. Check the number of discovered pages: if your site has 30 pages and the sitemap lists 4, something is missing.</p>
+
+<h2>Step 3: Read the Performance Report</h2>
+<p>The Performance report is where most of the value sits. It shows four numbers for the period you choose:</p>
+${cards([
+  ['Clicks', 'How many times someone clicked through to your site from Google Search.'],
+  ['Impressions', 'How many times one of your pages appeared in results someone saw.'],
+  ['CTR', 'Click-through rate: clicks divided by impressions.'],
+  ['Average position', 'Roughly where your page appeared. Position 1 to 10 is usually page one.'],
+])}
+<h3>Four Questions to Ask the Performance Report</h3>
+<ol>
+<li><strong>Which searches find us?</strong> Open the <em>Queries</em> tab. Look for your service and area words, for example "skin specialist Clifton" or "school admission Gulistan-e-Jauhar". If you see only your business name, Google does not yet connect you with your services.</li>
+<li><strong>Which pages get seen but not clicked?</strong> Switch to the <em>Pages</em> tab and sort by impressions. A page with many impressions and almost no clicks often has a weak title or description. Rewrite the title so it states the service, the area and a clear reason to click.</li>
+<li><strong>What is close to page one?</strong> Look for queries with an average position between about 8 and 20. These are the cheapest wins: improving the page that ranks for them, adding detail and linking to it from other pages can move it onto page one.</li>
+<li><strong>Is mobile different from desktop?</strong> Use the <em>Devices</em> tab. In Pakistan most local searches happen on phones, so a page that performs well on desktop but poorly on mobile usually has a speed or layout problem.</li>
+</ol>
+<p>Use the date filter's <strong>Compare</strong> option to set the last three months against the previous three months. Remember that the most recent two or three days are usually incomplete, and that Search Console keeps around 16 months of data, so export anything you want to keep longer.</p>
+
+<h2>Step 4: Check That Your Pages Are Indexed</h2>
+<p>A page that is not indexed cannot rank, however good it is. The <strong>Pages</strong> report (under Indexing) splits your URLs into indexed and not indexed, with a reason for each group.</p>
+<h3>Common "Not Indexed" Reasons and What to Do</h3>
+<table>
+<thead><tr><th>Reason shown</th><th>What it usually means</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>Crawled – currently not indexed</td><td>Google read the page but did not think it worth adding yet</td><td>Make the page more complete and useful, and link to it from your main pages</td></tr>
+<tr><td>Discovered – currently not indexed</td><td>Google knows the URL but has not fetched it</td><td>Add internal links and keep it in the sitemap; this often clears with time</td></tr>
+<tr><td>Excluded by "noindex" tag</td><td>The page tells Google not to index it</td><td>Remove the noindex setting if the page should appear (a common leftover from site launch)</td></tr>
+<tr><td>Duplicate without user-selected canonical</td><td>Google sees it as a copy of another page</td><td>Make each page clearly different, or point it to the main version with a canonical tag</td></tr>
+<tr><td>Not found (404)</td><td>The address no longer exists</td><td>Fine if the page was removed on purpose; redirect it if it moved</td></tr>
+</tbody>
+</table>
+<p>Not every excluded URL is a problem. Tag pages, old test pages and duplicate versions are meant to stay out. Focus on the pages you want customers to find: your home page, service pages, city or area pages and contact page.</p>
+<h3>Using URL Inspection for One Page</h3>
+<p>Paste any page address into the search bar at the top of Search Console. URL Inspection tells you whether that page is on Google, when it was last crawled and which canonical Google chose. After publishing or significantly updating an important page, click <strong>Request indexing</strong>. Use it for key pages only; requesting the same page again and again does not speed things up.</p>
+
+<h2>Step 5: See Which Sites Link to You</h2>
+<p>The <strong>Links</strong> report shows your top linked pages, the top sites linking to you and your internal links. For a local business, the useful checks are simple: are your local directory listings, association memberships and partner websites showing up as linking sites? Are your most important service pages receiving internal links from your home page? If a key page has very few internal links, add links to it from related pages. For a step-by-step approach to earning links, read our guide on <a href="/what-is-backlinking-and-how-to-do-it/">how to do backlinking safely</a>.</p>
+
+<h2>Step 6: Keep an Eye on Experience and Security</h2>
+<ul>
+<li><strong>Core Web Vitals:</strong> groups your pages as Good, Needs improvement or Poor for loading speed and stability on mobile and desktop. Fix "Poor" mobile pages first.</li>
+<li><strong>HTTPS:</strong> confirms your pages are served securely.</li>
+<li><strong>Manual actions:</strong> should say "No issues detected". If Google has taken action against spammy links or content, it appears here with an explanation.</li>
+<li><strong>Security issues:</strong> warns if the site has been hacked or is showing harmful content. Act on this immediately.</li>
+</ul>
+<p>Search Console also sends email alerts for new problems to verified owners, so make sure the owner email is one that someone actually reads.</p>
+
+<h2>Using Search Console for Local SEO</h2>
+<p>Search Console is especially helpful for businesses that depend on nearby customers:</p>
+<ul>
+<li><strong>Filter queries by area names.</strong> Use a query filter containing your area or city (for example "Karachi", "DHA" or "Johar") to see which local searches already show your site.</li>
+<li><strong>Find missing area pages.</strong> If impressions appear for an area you serve but you have no page about it, a well-written page for that area can capture those searches.</li>
+<li><strong>Check the page your Business Profile links to.</strong> Many businesses link their profile to the home page. If a specific service or branch page performs better in Search Console, consider linking to that page instead. Our <a href="/google-business-profile/">Google Business Profile optimisation</a> service covers this as part of setup.</li>
+<li><strong>Watch near-me style searches.</strong> Searches like "clinic near me" depend heavily on Maps. If they appear in Search Console with low positions, the work is usually on your profile, reviews and local relevance; see <a href="/google-maps-ranking/">how Google Maps ranking works</a>.</li>
+</ul>
+
+<h2>A Simple Monthly Search Console Routine</h2>
+<ol>
+<li>Open Performance, compare the last 28 days with the previous period and note clicks and impressions.</li>
+<li>List three queries in positions 8 to 20 and improve the pages that rank for them.</li>
+<li>Find one page with high impressions and low CTR and rewrite its title and description.</li>
+<li>Check the Pages report for any important page that has dropped out of the index.</li>
+<li>Check Manual actions and Security issues, then glance at Core Web Vitals.</li>
+</ol>
+<p>Fifteen to thirty minutes a month is enough for most small businesses. Write down what you changed and when, so that next month you can see whether it helped.</p>
+
+<h2>Want Google Peak to Set It Up for You?</h2>
+<p>If you would rather not touch DNS records and reports, Google Peak can set up Search Console with you as the owner, connect it to your Business Profile work and send you a plain-language summary of what to fix first. <a href="https://wa.me/923026644789" target="_blank" rel="noopener">WhatsApp Google Peak on +92 302 6644789</a> with your website address.</p>
+`,
+  faq: [
+    ['Is Google Search Console free?', 'Yes. Search Console is a free tool from Google for anyone who can verify ownership of a website.'],
+    ['How long after setup does data appear?', 'Data usually starts appearing within a few days of verification. Domain properties can also show some data collected before you verified.'],
+    ['What is a good average position?', 'Positions 1 to 10 are usually the first page. Look at position for each important query rather than the site-wide average, which mixes many searches.'],
+    ['Does Search Console show Google Maps calls?', 'No. Calls, direction requests and messages are counted in your Google Business Profile performance screen. Search Console covers clicks from Google Search results to your website.'],
+    ['Should my web developer own the Search Console property?', 'No. The business should own it with its own Google account and add the developer or agency as a user, so access stays with the business.'],
+  ],
+  related: [['/google-business-profile/', 'Google Business Profile Optimisation'], ['/google-maps-ranking/', 'Google Maps Ranking Service'], ['/seo-search-engine-optimization/', 'SEO Checklist for Small Businesses'], ['/what-is-backlinking-and-how-to-do-it/', 'How to Do Backlinking Safely']],
+  sources: 'Further reading: Google Search Console Help — https://support.google.com/webmasters',
+  images: [
+    v('google-search-console-guide-pakistan-performance-report-chart', 'Google Search Console guide: a business owner in Pakistan reviewing search clicks and impressions on a laptop dashboard', 'Google Search Console Performance Report for Business Owners', 'Reading clicks, impressions, CTR and position in Search Console. Illustration by Google Peak, Karachi.', 'Google Peak illustration for its Google Search Console guide, showing a business owner in Karachi reviewing search clicks, impressions and position trends to find local SEO opportunities.'),
+    v('google-search-console-guide-pakistan-indexing-links-chart', 'Google Search Console guide: checking which website pages are indexed and which sites link to them', 'Indexing and Links in Google Search Console', 'Checking page indexing and backlinks in Search Console. Illustration by Google Peak, Pakistan.', 'Google Peak illustration showing how Search Console helps businesses in Pakistan check which pages are indexed, inspect individual URLs and see the websites that link to them.'),
+  ],
+};
+
+export const guidePages = [whatIsSeo, seoChecklist, seoCw, cwDef, blHow, blBen, rewrite, energy, gscGuide];
