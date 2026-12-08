@@ -10,7 +10,7 @@ const legalPage = {
   eyebrow: 'Legal SEO · For Lawyers in Pakistan',
   h1: 'SEO for Lawyers in Pakistan — Get Clients From Google Maps and City Searches',
   intro: 'Clients search “divorce lawyer in Lahore”, “tax lawyer in Islamabad” or “lawyer near me” and call one of the first names they see. Google Peak runs its own network of legal websites in Pakistan, and uses the same methods to put your chamber or law firm in front of those clients.',
-  body: `
+  body: `<h2>SEO for Lawyers in Pakistan: Google Maps and City Search</h2>
 <h2>Why Lawyers Choose Google Peak</h2>
 <p>Our group runs legal websites for family law, divorce, court marriage, tax and city lawyers in Karachi, Lahore, Islamabad, Rawalpindi and other cities — many of them on Google’s first page for competitive searches. We are not guessing what works for lawyers; we do it on our own sites every day.</p>
 
@@ -62,7 +62,7 @@ const packagePage = {
   eyebrow: 'New Business Website Package',
   h1: 'Business Website Package — PKR 25,000 With Domain, Hosting and Google Listing',
   intro: 'Just registered a company, sole proprietorship or partnership? Get a professional, mobile-friendly website, your own domain, the first year of hosting and a Google Business Profile — all for a fixed PKR 25,000. Registering your business with our group? Pay only PKR 20,000.',
-  body: `
+  body: `<h2>Business Website Package in Pakistan With Domain and Hosting</h2>
 <p><strong>For complete website design and development</strong> (larger sites, online stores and custom builds), our sister team Digitocrate handles builds: <a href="https://digitocrate.com/web-development/">website design and development by Digitocrate</a>. This page covers the fixed starter package only.</p>
 
 <h2>What You Get for PKR 25,000</h2>

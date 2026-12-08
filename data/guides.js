@@ -246,7 +246,7 @@ const blHow = {
   eyebrow: 'Link Building · Google Peak Guide',
   h1: 'What is Backlinking and How to Do It Safely?',
   intro: 'Backlinking is the process of getting other websites to link to yours. Google treats each relevant link as a recommendation that helps it trust your pages, and ignores or penalises links that look manipulated. This guide explains how Google sees backlinks, gives a step-by-step backlinking plan for a local business in Pakistan, and shows how to check which sites already link to you.',
-  body: `
+  body: `<h2>What Is Backlinking and How to Do It Safely</h2>
 <h2>Backlinking Explained in One Minute</h2>
 <p>A backlink is a clickable link on another website pointing to your site. Backlinking is the ongoing work of earning those links. Google treats links from relevant, reputable sites as votes of confidence; links from spam sites can do harm. In Urdu terms, if you have wondered "backlink kya hai", it is simply another website pointing its readers to yours.</p>
 

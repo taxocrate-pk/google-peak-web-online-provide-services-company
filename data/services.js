@@ -36,7 +36,7 @@ const home = {
   eyebrow: 'Google Peak · Local SEO & Google Maps',
   h1: 'Local SEO Services in Pakistan — Reach the Peak of Google Maps',
   intro: 'When customers search “near me” or “in Karachi”, Google shows three businesses on the map first. Google Peak puts your business there — with a fully optimised Google Business Profile, reviews, local citations and city pages. For clinics, lawyers, restaurants, schools, shops and every local business in Pakistan.',
-  body: `
+  body: `<h2>Local SEO in Pakistan: Reaching the Top of Google Maps</h2>
 <h2>Why the Google Maps Top 3 Matters</h2>
 <p>For local searches, Google shows a map with three businesses — the “local pack” — above the normal results. Most calls, WhatsApp messages and direction requests go to those three. If your business is not there, customers simply do not see you, even if your website is good.</p>
 <p>Ranking on the map depends on three things: how <strong>relevant</strong> your profile is to the search, how <strong>close</strong> you are to the customer, and how <strong>prominent</strong> your business is online — reviews, citations, links and your website. Google Peak works on all three.</p>
@@ -95,7 +95,7 @@ const seoPage = {
   eyebrow: 'Local SEO',
   h1: 'Local SEO Services — Rank in Your City, Not Just on Google',
   intro: 'Local SEO helps your business appear when people nearby search for what you offer — “plumber in Gulshan”, “lawyer in Islamabad”, “bakery near me”. Google Peak combines Google Business Profile work with local pages, citations and links so you show up on the map and in the normal results.',
-  body: `
+  body: `<h2>Local SEO Services for Your City in Pakistan</h2>
 <h2>What Our Local SEO Service Includes</h2>
 <ul>
 <li><strong>Keyword and area map:</strong> the exact searches and areas that bring you customers.</li>
@@ -146,7 +146,7 @@ const gbpPage = {
   eyebrow: 'Google Business Profile',
   h1: 'Google Business Profile Optimisation — Setup, Verification and Management',
   intro: 'Your Google Business Profile (formerly Google My Business) is often the first thing customers see — before your website. Google Peak sets it up correctly, gets it verified, fills every field that matters and keeps it active every week.',
-  body: `
+  body: `<h2>Google Business Profile Setup and Optimisation in Pakistan</h2>
 <h2>What We Do on Your Profile</h2>
 ${cards([
   ['Setup & Verification', 'Create or claim the profile and guide you through video or postcard verification.'],
@@ -193,7 +193,7 @@ const mapsPage = {
   eyebrow: 'Google Maps Ranking',
   h1: 'Google Maps Ranking — Get Into the Local Top 3',
   intro: 'Google Maps decides which three businesses appear first for searches like “dentist near me” or “lawyer in Clifton”. We improve the signals Google uses, and show you a map grid every month with your position across your area.',
-  body: `
+  body: `<h2>Google Maps Ranking: Getting Into the Local Top 3</h2>
 <h2>How Google Decides Map Rankings</h2>
 <table>
 <thead><tr><th>Factor</th><th>What it means</th><th>What we do</th></tr></thead>
@@ -241,7 +241,7 @@ const reviewsPage = {
   eyebrow: 'Reviews & Reputation',
   h1: 'Google Review Management — More Genuine Reviews, Better Replies',
   intro: 'Customers read reviews before they call. Google Peak helps you collect more genuine reviews, replies to them professionally on your behalf, and helps you respond calmly to negative ones.',
-  body: `
+  body: `<h2>Google Review Management for Local Businesses in Pakistan</h2>
 <h2>What Is Included</h2>
 ${cards([
   ['Review Link & QR Code', 'A short link and printable QR code for your counter, receipts and WhatsApp.'],
@@ -278,7 +278,7 @@ const aboutPage = {
   eyebrow: 'About Google Peak',
   h1: 'About Google Peak — Local SEO Specialists Since 2016',
   intro: 'Google Peak is a Karachi-based company working since 2016. Our name says what we do: help local businesses reach the peak of Google — the top of Google Maps and local results.',
-  body: `
+  body: `<h2>About Google Peak: Local SEO Specialists in Pakistan</h2>
 <h2>Who We Are</h2>
 <p>Google Peak is part of the Digitocrate group, which runs and ranks a large network of its own websites in law, tax, marriage and family services across Pakistan. Everything we recommend to clients we test first on our own sites.</p>
 <p>Our SEO work is led by Syed Mohsin Ali Shah, who has more than 28 years of experience in search.</p>
@@ -322,7 +322,7 @@ const contactPage = {
   eyebrow: 'Contact Google Peak',
   h1: 'Contact Google Peak — Free Google Maps Check',
   intro: 'Send us your business name, area and the searches you want to appear for. We will check where you rank on Google Maps today and reply with a short plan — free.',
-  body: `
+  body: `<h2>Contact Google Peak for a Free Google Maps Check</h2>
 <h2>How to Contact Google Peak</h2>
 <table>
 <thead><tr><th>Method</th><th>Details</th></tr></thead>
@@ -365,7 +365,7 @@ const gpPage = {
   eyebrow: 'What is Google Peak?',
   h1: 'What is Google Peak? The Karachi Local SEO Company Explained',
   intro: 'Google Peak is a local SEO company in Karachi, Pakistan. It helps clinics, lawyers, restaurants, schools, shops and other local businesses appear at the top of Google Maps and local search results.',
-  body: `
+  body: `<h2>What Is Google Peak? Karachi Local SEO Company</h2>
 <h2>Google Peak in Short</h2>
 <table>
 <tbody>
