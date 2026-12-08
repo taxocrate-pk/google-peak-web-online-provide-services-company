@@ -4,8 +4,8 @@ import { site } from '@/data/site';
 const PATH = '/website-and-seo-cost-pakistan/';
 const URL = `${site.url}${PATH}`;
 // This page uses the Pakistan website-package WhatsApp line (owner-approved, 26 Nov 2026).
-const WA = 'https://wa.me/923166644789?text=' + encodeURIComponent('Hi Google Peak, I want to know the fees for a website and SEO.');
-const WA_TEXT = '0316-6644789';
+const WA = 'https://wa.me/923026644789?text=' + encodeURIComponent('Hi Google Peak, I want to know the fees for a website and SEO.');
+const WA_TEXT = '0302-6644789';
 
 const TITLE = 'Website + SEO Cost in Pakistan: Fees to Build a Site and Get Found | Google Peak';
 const DESC = 'What a website and SEO cost in Pakistan: website packages from Rs 25,000 with Google Business Profile, SEO from Rs 8,000 per month, content and what to budget for year one and after.';

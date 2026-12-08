@@ -1,5 +1,5 @@
 // Legal-sector websites offered to lawyers: rent first, partnership or sale also possible.
-export const offerPhone = '923332316871';
+export const offerPhone = '923026644789';
 export const legalSites = {
   'Premium legal names': [
     ['qanoonhouse.com + .pk + .com.pk', 'Qanoon House — franchise-ready legal brand, all three domains together', 'PKR 50 lakh'], ['advocates.com.pk', 'Advocates — Pakistan', 'PKR 50 lakh'], ['attorneys.com.pk', 'Attorneys — Pakistan', 'PKR 50 lakh'],

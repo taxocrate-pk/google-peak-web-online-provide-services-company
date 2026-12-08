@@ -329,8 +329,8 @@ const contactPage = {
 <tbody>
 <tr><td>WhatsApp</td><td><a href="https://wa.me/923026644789">+92 302 6644789</a></td></tr>
 <tr><td>Email</td><td><a href="mailto:info@googlepeak.com">info@googlepeak.com</a></td></tr>
-<tr><td>Phone</td><td><a href="tel:+923026644789">+92 302 6644789</a></td></tr>
-<tr><td>Office</td><td>M-51, Mezzanine Floor, Muneer Mobile Mall, Block 17, Gulistan-e-Jauhar, Karachi</td></tr>
+<tr><td>Phone</td><td><a href="https://wa.me/923026644789" target="_blank" rel="noopener">+92 302 6644789</a></td></tr>
+<tr><td>Office</td><td>Supreme Corner, Gulistan-e-Jauhar, Karachi</td></tr>
 <tr><td>Meetings</td><td>Online, or at the Karachi office by appointment</td></tr>
 </tbody>
 </table>
