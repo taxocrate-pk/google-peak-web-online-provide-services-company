@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { site, nav } from '@/data/site';
 const guides = [
+  ['/google-search-updates-december-2026/', 'December 2026 Google Search Updates'],
   ['/what-is-seo-is-seo-important-how-does-seo-work-learn-seo/', 'What is SEO?'],
   ['/what-is-backlinking-and-how-to-do-it/', 'How to Build Backlinks'],
   ['/google-search-console-guide-for-business-owners/', 'Google Search Console Guide'],
