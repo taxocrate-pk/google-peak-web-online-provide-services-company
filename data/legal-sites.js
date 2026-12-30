@@ -14,7 +14,7 @@ export const legalSites = {
     ['qanoongroup.com', 'Qanoon Group — legal network brand for any Muslim-majority country', 'PKR 50 lakh'],
     ['taxocrate.com', 'Taxocrate — global tax brand, with Taxocrate (Pvt) Limited company registration', 'PKR 50 lakh'],
     ['court-marriage.com', 'Court marriage worldwide — India, South Africa, UK and more; aged domain with strong backlinks', 'PKR 25 lakh'], ['courtmarriage.world', 'Court marriage — worldwide name', 'PKR 5 lakh'],
-    ['courtmarriagelaw.com', 'Court marriage law — worldwide name', 'PKR 5 lakh'], ['courtmarriage.services', 'Exact keyword: court marriage services — worldwide', 'PKR 10 lakh'], ['marriage.international', 'International marriage', 'PKR 5 lakh'],
+    ['courtmarriagelaw.com', 'Court marriage law — worldwide name', 'PKR 5 lakh'], ['marriage.international', 'International marriage', 'PKR 5 lakh'],
     ['onlinenikah.co.uk', 'Online Nikah — UK', 'PKR 5 lakh'],
     ['nikahhouse.com', 'Nikah brand', 'PKR 5 lakh'],
     ['e-marriages.com', 'Online marriage services', 'PKR 5 lakh'],
@@ -24,7 +24,7 @@ export const legalSites = {
     ['lahorelawyers.com.pk', 'Lahore — new fast Next.js site'], ['rawalpindilawyers.com.pk', 'Rawalpindi'], ['hyderabadlawyers.com.pk', 'Hyderabad'],
     ['faisalabadlawyers.com.pk', 'Faisalabad'], ['multanlawyers.com.pk', 'Multan'], ['quettalawyers.com.pk', 'Quetta'],
     ['peshawarlawyers.com.pk', 'Peshawar'], ['gujranwalalawyers.com.pk', 'Gujranwala'], ['karachi.legal', 'Karachi — premium .legal'],
-    ['lahore.legal', 'Lahore — premium .legal'], ['islamabad.legal', 'Islamabad — premium .legal'], ['rawalpindi.legal', 'Rawalpindi — .legal'],
+    ['lahore.legal', 'Lahore — premium .legal'], ['rawalpindi.legal', 'Rawalpindi — .legal'],
   ],
   'National legal names': [
     ['familylawyers.com.pk', 'Family lawyers — Pakistan'], ['pakistanlawyers.com.pk', 'Lawyers directory — Pakistan'], ['pakistanlegal.com.pk', 'Legal services — Pakistan'],
