@@ -45,3 +45,5 @@ h1{background:linear-gradient(90deg,#1f2a44 0%,#1f2a44 55%,#c2321c 100%);-webkit
 .faq details[open]{border-color:var(--amber);background:#fffbf4}
 .nav a:hover{color:var(--red)}
 .ftr{background:linear-gradient(135deg,#1f2a44,#2a1f44)}
+.content table{display:block;max-width:100%;overflow-x:auto}
+@media(max-width:600px){.sidetab{top:auto;bottom:90px;transform:none;writing-mode:horizontal-tb;border-radius:8px 0 0 8px;padding:8px 10px}}
