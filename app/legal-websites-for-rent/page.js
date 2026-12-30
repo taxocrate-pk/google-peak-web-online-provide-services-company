@@ -28,7 +28,7 @@ export default function Page() {
       <h2>Our Top 10 Promise</h2>
       <div className="cards">
         <div className="card"><h3>Already in the top 10</h3><p>Many of these sites already rank on Google. You take them over as they are, with promotion continuing every month.</p></div>
-        <div className="card"><h3>Not yet in the top 10</h3><p>Choose the site and pay a booking deposit. We take one to two months to bring its main pages into Google's top 10.</p></div>
+        <div className="card"><h3>Not yet in the top 10</h3><p>Choose the site and pay a booking deposit. Ranking takes time and cannot be guaranteed; we report progress to you every month.</p></div>
         <div className="card"><h3>Deposit back</h3><p>If the main pages are not in the top 10 at the end of the agreed period, the booking deposit is returned. The terms are written into the agreement.</p></div>
       </div>
       <p dir="rtl" lang="ur" style={{ ...ur, fontSize: 18 }}>جو سائٹس پہلے سے ٹاپ 10 میں ہیں وہ اسی حالت میں ملیں گی۔ باقی سائٹس کے لیے بیعانہ دیں، ہم ایک سے دو ماہ میں ٹاپ 10 میں لائیں گے — نہ آئیں تو بیعانہ واپس۔</p>
@@ -41,9 +41,9 @@ export default function Page() {
         <div className="card"><h3>Basic Rental</h3><p style={{ fontSize: 26, fontWeight: 800, color: '#b3261e' }}>PKR 25,000 / month</p>
           <ul><li>Ready legal website with your name, photo, office address and number</li><li>WhatsApp and call buttons — enquiries come straight to you</li><li>Basic Google promotion and upkeep</li><li>Ideal for new advocates starting practice</li></ul>
           <a className="btn btn-sm" href={wa('a website', 'Basic Rental package (PKR 25,000/month)')}>Start Basic Rental</a></div>
-        <div className="card"><h3>Top 10 Guarantee</h3><p style={{ fontSize: 26, fontWeight: 800, color: '#b3261e' }}>PKR 50,000 / month</p>
-          <ul><li>Everything in Basic Rental</li><li>Full Google promotion for your city and practice area</li><li>Top 10 Google ranking guarantee — booking deposit refunded if not reached in 1–2 months</li><li>For advocates who want regular clients</li></ul>
-          <a className="btn btn-sm" href={wa('a website', 'Top 10 Guarantee package (PKR 50,000/month)')}>Start Top 10 Package</a></div>
+        <div className="card"><h3>Growth Package</h3><p style={{ fontSize: 26, fontWeight: 800, color: '#b3261e' }}>PKR 50,000 / month</p>
+          <ul><li>Everything in Basic Rental</li><li>Full Google promotion for your city and practice area</li><li>Monthly SEO work and a written progress report (map rank grid and Search Console data)</li><li>For advocates who want regular clients</li></ul>
+          <a className="btn btn-sm" href={wa('a website', 'Growth package (PKR 50,000/month)')}>Start Growth Package</a></div>
       </div>
     </section>
     <section className="wrap" id="list" style={{ padding: '0 16px 30px' }}>
